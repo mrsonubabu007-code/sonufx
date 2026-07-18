@@ -2,18 +2,19 @@
 Sonufx Official Website
 <section class="hero">
 
+<span class="tagline">Creative Visual Designer</span>
+
 <h1>SONU FX</h1>
 
-<h2>Creative Visual Designer</h2>
-
-<p>
-Film • Design • Edit
-</p>
+<h2>Film • Design • Edit</h2>
 
 <p class="hero-text">
-Wedding Films • Cinematic Photography • Graphic Design • Album Design • Photo Retouching • Color Grading • Video Editing • Motion Graphics • Branding • Social Media Content • Visual Storytelling
+Crafting timeless stories through cinematic films, photography and creative design.
 </p>
 
-<a href="#" class="btn">View Portfolio</a>
+<div class="hero-buttons">
+<a href="#portfolio" class="btn">View Portfolio</a>
+<a href="#contact" class="btn-outline">Get in Touch</a>
+</div>
 
 </section>
